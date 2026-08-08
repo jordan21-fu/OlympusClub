@@ -7,6 +7,10 @@ body {
     scroll-behavior: smooth;
 }
 
+
+
+
+
 * {
     margin: 0;
 }
@@ -83,7 +87,13 @@ body {
     }
 }
 
-
+.fondo22 {
+position: absolute;
+object-fit: cover;
+object-position: 90% center;
+width: 100%;
+height: 100%;
+}
 @keyframes blur {
     0% {
         filter: blur(20px);
@@ -207,15 +217,17 @@ nav ul li:hover {
     bottom: 8%;
     left: 25%;
     border-radius: 60px;
-    animation: 3s aparecer2 cubic-bezier(.1, .02, .06, .97);
+    transition: 1s ease;
 }
 
 div .falsoBoton:hover {
-    border: 2px solid #000000;
-    outline: 2px solid rgb(255, 202, 27);
-    outline-offset: 1px;
+    transition: 0.5s ease;
+    background: white;
     cursor: pointer;
-
+    color: orange;
+    text-shadow:none;
+    font-size: 37px;
+    
 }
 
 nav ul li a {
@@ -230,10 +242,7 @@ a {
     color: #ffffff;
 }
 
-a:hover {
-    color: #ffbb1c;
-    text-decoration-color: #ffffff;
-}
+
 
 .bloqueDos {
     width: 100%;
@@ -420,6 +429,119 @@ h2#tituloDos {
     width: 100%;
     height: 100%;
 }
+
+section.bloqueprecios{
+    height: auto ;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.tituloPlanes{
+    position: relative;
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+    font-size: 80px;
+}
+.tituloPlanes span{
+    color: orange;
+}
+
+.tarjetas{
+    position: relative;
+    width: 80%;
+    height: 750px;
+    background-color: #00000050;
+    backdrop-filter: blur(20px);
+    justify-self: center;
+    margin: 1% 0 0 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    border-radius: 40px;
+}
+.tarjeta{
+    background-color: rgb(248, 246, 246);
+    width: 450px;
+    height: 600px;
+    justify-self: center;
+    border-radius: 40px;
+    text-align: center;
+    color: rgb(31, 30, 30);
+    transition: 0.3s ease;
+}
+
+.tarjeta:hover{
+    border:solid 3px orange;
+    background-color: orange;
+    padding: 5px 0;
+}
+.tarjeta:hover .botonComprar{
+    background-color: white;
+}
+.botonComprar:hover{
+    cursor: pointer;
+}
+.tarjeta h2{
+    font-size: 50px;
+    margin-top: 10px;
+    color: #000;
+    font-family:'DM Sans',sans-serif;
+    font-weight: 900;
+}
+.check{
+    color: green;
+    font-size: 27px;
+}
+.tarjeta p{
+    font-family:'DM Sans',sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    align-self:center;
+    padding-top: 20px;
+    padding-left: 20px;
+    text-align: left;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+    color: #202020;
+}
+.tarjeta h2.precioo{
+    text-align: left;
+    padding-left: 30px;
+    padding-top: 0;
+    font-family:'DM Sans',sans-serif;
+    margin: 0;
+}
+.precioo span{
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.numeroTachado{
+    font-family:'DM Sans',sans-serif;
+    font-weight: 500;
+    color: #414141;
+    padding-left: 20px;
+    
+}
+.botonComprar{
+    font-family:'DM Sans',sans-serif;
+    font-weight: 900;
+    background-color: orange;
+    padding: 15px 0;
+    width: 90%;
+    font-size: 22px;
+    margin-top: 40px;
+    border-radius: 30px;
+    justify-self: center;
+    
+}
+.tarjeta:hover h2,.tarjeta:hover p,.tarjeta:hover h2.precioo,.tarjeta:hover .precioo span,.tarjeta:hover .numeroTachado {
+    color: white;
+}
+
 
 .bloqueCuatro {
     height: 100vh;
@@ -817,9 +939,226 @@ input[type="submit"] {
         width: 25%;
         left: 18%;
     }
+
+    .tituloPlanes{
+        position: relative;
+        text-align: center;
+        color: white;
+        padding-top: 50px;
+        font-size: 80px;
+    }
+    .tituloPlanes span{
+        color: orange;
+    }
+
+    .tarjetas{
+        position: relative;
+        width: 80%;
+
+        height: 750px;
+        background-color: #00000050;
+        backdrop-filter: blur(20px);
+        justify-self: center;
+        margin: 1% 0 0 0;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        align-items: center;
+        border-radius: 40px;
+    }
+    .tarjeta{
+        background-color: rgb(248, 246, 246);
+        width: 325px;
+        height: 600px;
+        justify-self: center;
+        border-radius: 40px;
+        text-align: center;
+        color: rgb(31, 30, 30);
+        transition: 0.3s ease;
+    }
+
+    .tarjeta:hover{
+        border:solid 3px orange;
+        background-color: orange;
+        padding: 5px 0;
+    }
+    .tarjeta:hover .botonComprar{
+        background-color: white;
+    }
+    .botonComprar:hover{
+        cursor: pointer;
+    }
+    .tarjeta h2{
+        font-size: 50px;
+        margin-top: 10px;
+        color: #000;
+        font-family:'DM Sans',sans-serif;
+        font-weight: 900;
+    }
+    .check{
+        color: green;
+        font-size: 27px;
+    }
+    .tarjeta p{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        align-self:center;
+        padding-top: 20px;
+        padding-left: 20px;
+        text-align: left;
+        padding-bottom: 0;
+        margin-bottom: 0;
+        margin-top: 0;
+        color: #202020;
+    }
+    .tarjeta h2.precioo{
+        text-align: left;
+        padding-left: 30px;
+        padding-top: 0;
+        font-family:'DM Sans',sans-serif;
+        margin: 0;
+    }
+    .precioo span{
+        font-weight: 400;
+        font-size: 30px;
+    }
+
+    .numeroTachado{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 500;
+        color: #414141;
+        padding-left: 20px;
+        
+    }
+    .botonComprar{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 900;
+        background-color: orange;
+        padding: 15px 0;
+        width: 90%;
+        font-size: 22px;
+        margin-top: 40px;
+        border-radius: 30px;
+        justify-self: center;
+        
+    }
 }
 
 @media screen and (max-width: 1148px) {
+    .tituloPrincipal {
+        font-size: 55px;
+        text-align: left;
+        width: 25%;
+        left: 18%;
+    }
+
+    .tituloPlanes{
+        position: relative;
+        text-align: center;
+        color: white;
+        padding-top: 50px;
+        font-size: 80px;
+    }
+    .tituloPlanes span{
+        color: orange;
+    }
+
+    .tarjetas{
+        position: relative;
+        width: 80%;
+        height: auto;
+        background-color: #00000050;
+        backdrop-filter: blur(20px);
+        justify-self: center;
+        margin: 1% 0 0 0;
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        row-gap: 30px;
+        align-items: center;
+        border-radius: 40px;
+        padding: 20px 0;
+        padding-bottom: 20px;
+    }
+    .tarjeta{
+        background-color: rgb(248, 246, 246);
+        width: 400px;
+        height: 600px;
+        justify-self: center;
+        border-radius: 40px;
+        text-align: center;
+        color: rgb(31, 30, 30);
+        transition: 0.3s ease;
+    }
+
+    .tarjeta:hover{
+        border:solid 3px orange;
+        background-color: orange;
+        padding: 5px 0;
+    }
+    .tarjeta:hover .botonComprar{
+        background-color: white;
+    }
+    .botonComprar:hover{
+        cursor: pointer;
+    }
+    .tarjeta h2{
+        font-size: 50px;
+        margin-top: 10px;
+        color: #000;
+        font-family:'DM Sans',sans-serif;
+        font-weight: 900;
+    }
+    .check{
+        color: green;
+        font-size: 27px;
+    }
+    .tarjeta p{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        align-self:center;
+        padding-top: 20px;
+        padding-left: 20px;
+        text-align: left;
+        padding-bottom: 0;
+        margin-bottom: 0;
+        margin-top: 0;
+        color: #202020;
+    }
+    .tarjeta h2.precioo{
+        text-align: left;
+        padding-left: 30px;
+        padding-top: 0;
+        font-family:'DM Sans',sans-serif;
+        margin: 0;
+    }
+    .precioo span{
+        font-weight: 400;
+        font-size: 30px;
+    }
+
+    .numeroTachado{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 500;
+        color: #414141;
+        padding-left: 20px;
+        
+    }
+    .botonComprar{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 900;
+        background-color: orange;
+        padding: 15px 0;
+        width: 90%;
+        font-size: 22px;
+        margin-top: 40px;
+        border-radius: 30px;
+        justify-self: center;
+        
+    }
+
+
+
     .fondo {
         object-position: 0 0 -2500px 0;
     }
@@ -895,6 +1234,121 @@ input[type="submit"] {
     }
 }
 
+@media screen and (max-width:700px) {
+    .tituloPlanes{
+        position: relative;
+        text-align: center;
+        color: white;
+        padding-top: 50px;
+        font-size: 50px;
+    }
+    .tituloPlanes span{
+        color: orange;
+    }
+
+    .tarjetas{
+        position: relative;
+        width: 90%;
+        height: auto;
+        background-color: #00000050;
+        backdrop-filter: blur(20px);
+        justify-self: center;
+        margin: 1% 0 0 0;
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        row-gap: 30px;
+        align-items: center;
+        border-radius: 40px;
+        padding: 20px 0;
+        padding-bottom: 20px;
+    }
+    .tarjeta{
+        background-color: rgb(248, 246, 246);
+        width: 350px;
+        height:500px;
+        justify-self: center;
+        border-radius: 40px;
+        text-align: center;
+        color: rgb(31, 30, 30);
+        transition: 0.3s ease;
+    }
+
+    .tarjeta:hover{
+        border:solid 3px orange;
+        background-color: orange;
+        padding: 5px 0;
+    }
+    .tarjeta:hover .botonComprar{
+        background-color: white;
+    }
+    .botonComprar:hover{
+        cursor: pointer;
+    }
+    .tarjeta h2{
+        font-size: 35px;
+        margin-top: 10px;
+        color: #000;
+        font-family:'DM Sans',sans-serif;
+        font-weight: 900;
+    }
+    .check{
+        color: green;
+        font-size: 23px;
+    }
+    .tarjeta p{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 500;
+        font-size: 15px;
+        align-self:center;
+        padding-top: 20px;
+        padding-left: 20px;
+        text-align: left;
+        padding-bottom: 0;
+        margin-bottom: 0;
+        margin-top: 0;
+        color: #202020;
+    }
+    .tarjeta h2.precioo{
+        text-align: left;
+        padding-left: 30px;
+        padding-top: 0;
+        font-family:'DM Sans',sans-serif;
+        margin: 0;
+    }
+    .precioo span{
+        font-weight: 400;
+        font-size: 30px;
+    }
+
+    .numeroTachado{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 500;
+        color: #414141;
+        padding-left: 20px;
+        
+    }
+    .botonComprar{
+        font-family:'DM Sans',sans-serif;
+        font-weight: 900;
+        background-color: orange;
+        padding: 15px 0;
+        width: 90%;
+        font-size: 20px;
+        margin-top: 30px;
+        border-radius: 30px;
+        justify-self: center;
+        
+    }
+    .fondo22 {
+    position: absolute;
+    object-fit: cover;
+    object-position: 90% center;
+    width: 100%;
+    height: 100%;
+}
+
+
+}
 @media screen and (max-width:1044px) {
     .tituloPrincipal {
         font-size: 50px;
@@ -909,12 +1363,13 @@ input[type="submit"] {
     }
 
     #tituloDos {
-        font-size: 50px !important;
+        font-size: 30px !important;
     }
 
     .textoDos {
-        font-size: 20px;
+        font-size: 15px;
         letter-spacing: 1.5px;
+        padding-top: 10px;
     }
 
     .separador {
@@ -923,11 +1378,12 @@ input[type="submit"] {
 
     .columnas {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(1, 1fr);
         height: auto;
         position: relative;
         letter-spacing: 1.2px;
-        width: 95%;
+        width: 85%;
+
     }
 
     .porqueOlympus {
@@ -952,9 +1408,10 @@ input[type="submit"] {
         letter-spacing: 1.5px;
         font-size: 16px;
         height: auto;
-        text-align: justify;
+        text-align: center;
         align-content: center;
         margin-bottom: 10px;
+        padding: 20px 0;
     }
 
     .textoYFilas {
@@ -986,19 +1443,19 @@ input[type="submit"] {
     }
 
     .titulo {
-        font-size: 25px;
+        font-size: 30px;
     }
 
     .columna {
         position: relative;
-        width: 100%;
+        width: 95%;
         font-size: 13px;
-        text-align: justify;
+        text-align: center;
     }
 
     .columna4 {
         position: relative;
-        width: 100%;
+        width: 95%;
         font-size: 13px;
         margin-bottom: 40px;
     }
@@ -1081,7 +1538,7 @@ input[type="submit"] {
     h1,
     h2,
     h3 {
-        font-size: 60px;
+        font-size: 30px;
     }
 
     .fondo3 {

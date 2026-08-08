@@ -1,8 +1,10 @@
 const menuBtn = document.getElementById("menuBtn");
 const menu = document.getElementById("menu");
-function abrir(){
+
+function abrir() {
     menu.classList.toggle("active");
 }
+
 
 const elementos = document.querySelectorAll(
     ".abajo, .arriba, .izquierda, .derecha"
@@ -14,8 +16,9 @@ const observer = new IntersectionObserver((entradas) => {
 
         if (entrada.isIntersecting) {
             entrada.target.classList.add("visible");
-        } else {
-            entrada.target.classList.remove("visible");
+
+            // Deja de observarlo después de aparecer
+            observer.unobserve(entrada.target);
         }
 
     });
@@ -23,6 +26,7 @@ const observer = new IntersectionObserver((entradas) => {
 }, {
     threshold: 0.2
 });
+
 
 elementos.forEach((elemento) => {
     observer.observe(elemento);
